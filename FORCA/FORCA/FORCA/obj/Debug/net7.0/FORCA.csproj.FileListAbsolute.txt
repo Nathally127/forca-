@@ -1,0 +1,15 @@
+C:\Users\aluno\Desktop\nathally\c#\FORCA\FORCA\FORCA\bin\Debug\net7.0\FORCA.exe
+C:\Users\aluno\Desktop\nathally\c#\FORCA\FORCA\FORCA\bin\Debug\net7.0\FORCA.deps.json
+C:\Users\aluno\Desktop\nathally\c#\FORCA\FORCA\FORCA\bin\Debug\net7.0\FORCA.runtimeconfig.json
+C:\Users\aluno\Desktop\nathally\c#\FORCA\FORCA\FORCA\bin\Debug\net7.0\FORCA.dll
+C:\Users\aluno\Desktop\nathally\c#\FORCA\FORCA\FORCA\bin\Debug\net7.0\FORCA.pdb
+C:\Users\aluno\Desktop\nathally\c#\FORCA\FORCA\FORCA\obj\Debug\net7.0\FORCA.csproj.AssemblyReference.cache
+C:\Users\aluno\Desktop\nathally\c#\FORCA\FORCA\FORCA\obj\Debug\net7.0\FORCA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aluno\Desktop\nathally\c#\FORCA\FORCA\FORCA\obj\Debug\net7.0\FORCA.AssemblyInfoInputs.cache
+C:\Users\aluno\Desktop\nathally\c#\FORCA\FORCA\FORCA\obj\Debug\net7.0\FORCA.AssemblyInfo.cs
+C:\Users\aluno\Desktop\nathally\c#\FORCA\FORCA\FORCA\obj\Debug\net7.0\FORCA.csproj.CoreCompileInputs.cache
+C:\Users\aluno\Desktop\nathally\c#\FORCA\FORCA\FORCA\obj\Debug\net7.0\FORCA.dll
+C:\Users\aluno\Desktop\nathally\c#\FORCA\FORCA\FORCA\obj\Debug\net7.0\refint\FORCA.dll
+C:\Users\aluno\Desktop\nathally\c#\FORCA\FORCA\FORCA\obj\Debug\net7.0\FORCA.pdb
+C:\Users\aluno\Desktop\nathally\c#\FORCA\FORCA\FORCA\obj\Debug\net7.0\FORCA.genruntimeconfig.cache
+C:\Users\aluno\Desktop\nathally\c#\FORCA\FORCA\FORCA\obj\Debug\net7.0\ref\FORCA.dll
